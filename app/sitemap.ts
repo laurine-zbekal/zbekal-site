@@ -27,8 +27,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...entry("prices", undefined, 0.7, "monthly"),
     ...entry("gift", undefined, 0.7, "monthly"),
     ...entry("contact", undefined, 0.6, "yearly"),
-    ...entry("legal", undefined, 0.2, "yearly"),
-    ...entry("privacy", undefined, 0.2, "yearly"),
-    ...entry("terms", undefined, 0.2, "yearly"),
+    // Mentions légales, confidentialité et CGV sont volontairement en « noindex » (noIndex: true dans leurs pages) :
+    // elles ne doivent donc pas figurer dans le sitemap, sinon Google reçoit deux consignes contraires
+    // (« indexe-moi » dans le sitemap, « n'indexe pas » dans la page) et le signale dans la Search Console.
+    // Pour les faire indexer un jour : retirer noIndex de ces six pages ET remettre les trois lignes
+    // entry("legal" | "privacy" | "terms", undefined, 0.2, "yearly") ici.
   ];
 }
