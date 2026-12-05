@@ -50,10 +50,22 @@ export const exhibitions: Exhibition[] = [
     place: { fr: "Centre culturel du Prieuré, Saint-Macaire-en-Mauges (Sèvremoine, 49)", en: "Centre culturel du Prieuré, Saint-Macaire-en-Mauges, Maine-et-Loire, France" },
     details: { fr: "J’y expose Toco farouche et Le Regard.", en: "On show: Wild Toco and The Gaze." },
     story: {
-      fr: "J’expose à la 36e édition de Regards, à Saint-Macaire-en-Mauges : près de 200 œuvres d’artistes amateurs et professionnels de la région, pendant neuf jours. J’y montre Toco farouche et Le Regard. Le samedi 5 décembre, ouverture de 14 h à 19 h ; ensuite tous les jours jusqu’au dimanche 13.",
-      en: "I’m showing at the 36th Regards exhibition in Saint-Macaire-en-Mauges: nearly 200 works by amateur and professional artists from the region, over nine days. I’m showing Wild Toco and The Gaze. Opens Saturday 5 December, 2 to 7 pm, then every day until Sunday 13.",
+      fr: "J’expose à la 36e édition de Regards, à Saint-Macaire-en-Mauges : près de 200 œuvres d’artistes amateurs et professionnels de la région, pendant neuf jours. J’y montre Toco farouche et Le Regard. C’est ouvert tous les jours jusqu’au dimanche 13 décembre.",
+      en: "I’m showing at the 36th Regards exhibition in Saint-Macaire-en-Mauges: nearly 200 works by amateur and professional artists from the region, over nine days. I’m showing Wild Toco and The Gaze. Open every day until Sunday 13 December.",
     },
     upcoming: true,
+    now: true,
+    ticker: {
+      fr: "L’exposition Regards est ouverte à Saint-Macaire-en-Mauges, venez y découvrir Toco farouche et Le Regard · Jusqu’au 13 décembre",
+      en: "The Regards exhibition is open in Saint-Macaire-en-Mauges: come and see Wild Toco and The Gaze · Until 13 December",
+    },
+    banner: {
+      title: { fr: "L’exposition Regards est ouverte.", en: "The Regards exhibition is open." },
+      text: {
+        fr: "Venez y découvrir Toco farouche et Le Regard, au Centre culturel du Prieuré à Saint-Macaire-en-Mauges, jusqu’au 13 décembre.",
+        en: "Come and see Wild Toco and The Gaze at the Centre culturel du Prieuré in Saint-Macaire-en-Mauges, until 13 December.",
+      },
+    },
     event: { start: "2026-12-05", end: "2026-12-13", venue: "Centre culturel du Prieuré", locality: "Saint-Macaire-en-Mauges" },
     url: "https://www.sevremoine.fr/actualite/inscription-regards/",
     urlLabel: { fr: "Horaires sur le site de Sèvremoine", en: "Opening hours (Sèvremoine website)" },
