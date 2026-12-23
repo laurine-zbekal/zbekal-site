@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   formatDetection: { email: false, telephone: false, address: false },
   openGraph: { siteName: site.name, type: "website" },
   robots: { index: true, follow: true },
+  verification: { other: { "msvalidate.01": site.bingVerification } },
 };
 
 export const viewport: Viewport = {

@@ -93,6 +93,12 @@ export const site = {
    */
   analytics: { gaId: (process.env.NEXT_PUBLIC_GA_ID ?? "G-SQZV8JB60C").trim() },
 
+  /**
+   * Preuve de propriété pour Bing Webmaster Tools (balise <meta name="msvalidate.01">, ce n’est pas un secret).
+   * Site ajouté le 23 décembre 2026 sur le compte Bing de Charly. Ne pas la retirer : Bing la revérifie.
+   */
+  bingVerification: "EB6BB5D23C24EE9B68CF23D93AB9251C",
+
   /** Année de création du site, pour le copyright */
   since: 2026,
 } as const;
